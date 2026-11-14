@@ -46,10 +46,11 @@ Built my foundation across risk analysis, requirements engineering, information 
 
 **Dissertation research:** *The Cyber Defense Implementation Digital Twin (CDIT): A Causal AI Framework for Predicting Tipping Points and Preventing Project Failure*. Applying Monte Carlo simulation, Bayesian updating, and causal analysis to enterprise-wide cyber defense programs.
 
-## Certifications
+## Certifications & Training
 
 - **CISSP**, Certified Information Systems Security Professional, (ISC)²
 - **AWS Certified Solutions Architect - Associate**, Amazon Web Services
+- **NSF I-Corps Regional Program** (Fall 2026 cohort), George Mason University
 - **AWS Certified Cloud Practitioner**, Amazon Web Services *(expired)*
 - **DHS Cybersecurity Service**, Risk Management and Compliance Technical Professional *(expired)*
 
