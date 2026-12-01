@@ -2,10 +2,10 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Alex A. Anvari",
-    "label": "Enterprise Security Architect | PhD Student in Systems Engineering and Operations Research",
+    "label": "Endpoint Platform Product Owner | PhD Student in Systems Engineering & Operations Research",
     "email": "Alex@Anvari.net",
     "url": "https://github.com/aanvaribah",
-    "summary": "Cybersecurity and systems engineering leader with nearly two decades of experience across the U.S. Federal Government. I've architected enterprise security for millions of endpoints, led teams of 200+ engineers on billion-dollar programs, and stayed hands-on through all of it. Currently pursuing a PhD in Systems Engineering at George Mason University, researching causal AI frameworks for cyber defense implementation, built on 10+ years of operational CDM experience at DHS CISA.",
+    "summary": "Cybersecurity and systems engineering leader with nearly two decades of experience across the U.S. Federal Government. I've architected enterprise security for millions of endpoints, led teams of 200+ engineers on billion-dollar programs, and stayed hands-on through all of it. Now the Endpoint Platform Product Owner in Booz Allen's Chief Information Office, after leading product security reviews and frontier AI vulnerability remediation in the firm's CISO organization. Currently pursuing a PhD in Systems Engineering at George Mason University, researching causal AI frameworks for cyber defense implementation, built on 10+ years of operational CDM experience at DHS CISA, and studying how AI agents behave when a security update breaks a running service.",
     "location": {
       "city": "Arlington",
       "region": "Virginia",
@@ -33,9 +33,41 @@
     {
       "name": "Booz Allen Hamilton",
       "location": "McLean, VA",
+      "position": "Endpoint Platform Product Owner",
+      "startDate": "2026-11",
+      "summary": "Endpoint Platform Product Owner in the Booz Allen Chief Information Office (CIO), leading the firm's Enterprise Endpoint Product Team.",
+      "highlights": [
+        "Lead the Enterprise Endpoint Product Team in the Booz Allen Chief Information Office (CIO), owning strategy, roadmap execution, and operations for the firm's corporate laptops and workstations across Windows, macOS, and Linux.",
+        "Product owner for the endpoint security suite (CrowdStrike, Airlock, Absolute DDS), endpoint lifecycle management, end-user endpoint operations, and the employee experience on firm devices."
+      ]
+    },
+    {
+      "name": "Booz Allen Hamilton",
+      "location": "McLean, VA",
       "position": "Enterprise Security Architect",
       "startDate": "2025-10",
-      "summary": "Supporting the Booz Allen CISO on product security. Developing, implementing, and operationalizing enterprise security checks for Booz Allen products and technical offerings. Evaluating products against FedRAMP, CMMC, Secure Software Development Framework (SSDF), and Secure-by-Design baselines, working directly with R&D teams and application owners to harden new offerings before market release. Led the security review and hardening that launched Booz Allen's first commercial product offering. Lead operator for Project Glasswing (Anthropic Claude Mythos) and Project Daybreak (OpenAI / GPT-5.5 Cyber), including an automated agentic static-code vulnerability remediation workflow that creates patches, packages pull requests, addresses CI/CD checks, incorporates developer feedback, and remediated 80% of Project Glasswing vulnerability findings. Developed an AI-enabled ATO Package agent-swarm validation engine for IL5 and FedRAMP High, used successfully for Booz Allen's first-ever PaaS product offering. Serving as Booz Allen sponsor and liaison to GMU's SEOR department for the sponsored Masters Capstone project, Secure Change Control of Infrastructure-as-Code (IaC) for Rapid Application Prototyping."
+      "endDate": "2026-11",
+      "summary": "Supported the Booz Allen CISO on product security. Developed, implemented, and operationalized enterprise security checks for Booz Allen products and technical offerings, evaluating them against FedRAMP, CMMC, Secure Software Development Framework (SSDF), and Secure-by-Design baselines and working directly with R&D teams and application owners to harden new offerings before market release. Served as Booz Allen's first-line researcher for agentic engineering and frontier AI cybersecurity capabilities.",
+      "highlights": [
+        "Lead operator for Project Glasswing (Anthropic Claude Mythos) and Project Daybreak (OpenAI / GPT-5.5 Cyber), using agentic engineering to generate fix pull requests that product teams merged at a 77% rate (326 of 422).",
+        "Ran Booz Allen's first Project Glasswing wave as sole operator, scanning 138 repositories across 8 products in 12 days; the work became a recurring scanning program for the firm's full product portfolio.",
+        "Created a threat-model-informed SAST runbook for unattended, multi-model scans launched from a single signed run specification.",
+        "Built a 127-finding ground-truth benchmark across 8 repositories to compare cyber models from Anthropic, OpenAI, xAI, and Mistral on recall and cost.",
+        "Led Booz Allen's early-access evaluation of Mistral Large 4; the findings became the firm's published endorsement in Mistral's October 2026 launch.",
+        "Added a local-only mode to AI security tooling so restricted source never reaches hosted models, and evaluated 35 local open-weight models across 7 approved families.",
+        "Built an AI-assisted security requirements framework (NIST SP 800-53 Rev 5, FedRAMP, and 6 crosswalks including SSDF, CMMC, and Secure by Design) that governs security reviews for more than 50 Booz Allen products.",
+        "Designed the Product Security operating model and staffing case from measured review demand across more than 50 products.",
+        "Consolidated product security review into a single maturity-based gate, migrating 22 products with zero lost records and cutting process documentation by about 80%.",
+        "Led end-to-end security reviews (intake, architecture, threat model, AI-assisted code review, red team, risk acceptance) for Vellox Navigator, Vellox LayerOne, Vellox Labs Guile, Agent Foundry, Vision AI, and other products.",
+        "Conducted the full security review and hardening for the launch of Vellox Reverser, Booz Allen's first product offering.",
+        "Served as security approver for the Vellox Ranger launch, owning evidence, findings disposition, executive review material, and customer assurance.",
+        "Developed an AI agent swarm that validates ATO packages for IL5 and FedRAMP High, used for Booz Allen's first PaaS product offering.",
+        "Analyzed enterprise secret-exposure data and delivered a 12-month remediation plan, including a recommendation for enterprise-wide push protection.",
+        "Raised web server identification across 479 external attack surface records from 49% to 94% with AI-assisted enrichment.",
+        "Authored a draft Application Security Baseline: 16 standards, 10 implementation guides, a starter kit, and a roadmap.",
+        "Obtained AI risk approval for 3 cyber-model use cases.",
+        "Served as Booz Allen sponsor and liaison to GMU's SEOR department for the sponsored Masters Capstone project, Secure Change Control of Infrastructure-as-Code (IaC) for Rapid Application Prototyping."
+      ]
     },
     {
       "name": "Booz Allen Hamilton",
@@ -50,8 +82,8 @@
       "location": "McLean, VA",
       "position": "Task Order Architecture Lead",
       "startDate": "2020-01",
-      "endDate": "2022-09",
-      "summary": "Led cyber architecture for a 250+ person engineering task order covering six CFO-Act agencies (OPM, DOI, DOT, DOE, USDA, VA) with a combined footprint of 2.6 million endpoints, 982,000 users, and 15,600 sites. Direct supervision of 21 engineers across information assurance, solution architecture, and systems engineering, with indirect oversight of 50+ additional engineers. Redesigned data normalization and ETL processes for CDM data integration, achieving 60% licensing cost savings. Spearheaded CDM's largest IV&V test event, an Elastic-based CDM Dashboard evaluation spanning asset management and identity/access management capabilities across multiple knowledge areas and tool layers, scoring 99% requirement satisfaction. Personally owned requirements and test case quality, adjudicated all client feedback, and served as primary technical resource throughout execution. Delivered an expanded Test Summary Report that set a new standard for that deliverable. Led deep-dive vulnerability and patch management response efforts after SolarWinds, Log4Shell, and BOD 22-01. Deployed Splunk and Elastic (Docker, AWS) for large-scale CDM solution testing environments. Created a technical learning series for a 200+ person engineering audience. Managed engineering continuity through a 200-person drawdown after the 2020 election budget disruption, then rebuilt capacity during the 2022 spending surge."
+      "endDate": "2022-10",
+      "summary": "Led cyber architecture for a 250+ person engineering task order covering five CFO-Act agencies (OPM, DOI, DOT, DOE, VA) with a combined footprint of 2.6 million endpoints and 982,000 users. Direct supervision of 21 engineers across information assurance, solution architecture, and systems engineering, with indirect oversight of 50+ additional engineers. Redesigned data normalization and ETL processes for CDM data integration, achieving 60% licensing cost savings. Led CDM's largest IV&V test event, an Elastic-based CDM Dashboard evaluation spanning asset management and identity/access management capabilities across multiple knowledge areas and tool layers, scoring 99% requirement satisfaction. Personally owned requirements and test case quality, adjudicated all client feedback, and served as primary technical resource throughout execution. Delivered an expanded Test Summary Report that set a new standard for that deliverable. Led deep-dive vulnerability and patch management response efforts after SolarWinds, Log4Shell, and BOD 22-01. Deployed Splunk and Elastic (Docker, AWS) for large-scale CDM solution testing environments. Created a technical learning series for a 200+ person engineering audience. Managed engineering continuity through a 200-person drawdown after the 2020 election budget disruption, then rebuilt capacity during the 2022 spending surge."
     },
     {
       "name": "Booz Allen Hamilton",
@@ -75,7 +107,7 @@
       "position": "Technical Lead & Project Manager",
       "startDate": "2016-06",
       "endDate": "2017-11",
-      "summary": "Technical lead and project manager for an 8-person CDM deployment team at the Department of Justice under CDM Task Order 2C. Served as the primary liaison between DHS, Northrop Grumman, and DOJ, coordinating CDM tool deployment across all 20 DOJ bureaus. Oversaw technical deployment of BigFix for endpoint management and Tenable for vulnerability scanning across the DOJ enterprise. Led Risk Management Framework activities and drove the RSA Archer dashboard through the ATO process. Managed CDM pre-implementation checklists, agency dashboard design, and cross-bureau coordination for a geographically distributed deployment."
+      "summary": "Technical lead and project manager for an 8-person CDM deployment team at the Department of Justice under CDM Task Order 2C. Served as the primary liaison between DHS, Northrop Grumman, and DOJ, coordinating CDM tool deployment across all 20 DOJ bureaus. Oversaw technical deployment of BigFix for endpoint management and Tenable for vulnerability scanning across the DOJ enterprise. Led Risk Management Framework activities and took the RSA Archer dashboard through the ATO process. Managed CDM pre-implementation checklists, agency dashboard design, and cross-bureau coordination for a geographically distributed deployment."
     },
     {
       "name": "Northrop Grumman Corporation",
@@ -83,7 +115,7 @@
       "position": "Information System Security Officer (ISSO)",
       "startDate": "2014-03",
       "endDate": "2016-06",
-      "summary": "Information System Security Officer contracted to DHS Federal Network Resilience (FNR) and DOJ ATF. Led Risk Management Framework activities for the two largest umbrella General Support Systems at ATF, fully re-assessing all NIST 800-53 rev4 security controls and achieving new 3-year Authorities to Operate for both systems. Managed RMF for a dozen additional major application systems on sustained annual assessment timelines. Led remediation of a critical air-gapped FISMA system shared with the Government of Canada, dealing with legacy operating systems and analog munitions scanning equipment. Drove the enterprise-wide Windows 10 rollout security effort including DISA STIG compliance evaluation, executive authorization coordination, and continuous monitoring integration. Analyzed production CDM data to build automation and scoring methodologies, including automated Common Platform Enumeration (CPE) normalization routines and contributions to the Federal and Agency CDM Dashboard. Managed Agile/Scrum sprints for CDM Dashboard proof-of-concept efforts. Published ATF's first enterprise-wide Bluetooth protocol policy, establishing wireless security standards where none previously existed."
+      "summary": "Information System Security Officer contracted to DHS Federal Network Resilience (FNR) and DOJ ATF. Led Risk Management Framework activities for the two largest umbrella General Support Systems at ATF, fully re-assessing all NIST 800-53 rev4 security controls and achieving new 3-year Authorities to Operate for both systems. Managed RMF for a dozen additional major application systems on sustained annual assessment timelines. Led remediation of a critical air-gapped FISMA system shared with the Government of Canada, dealing with legacy operating systems and analog munitions scanning equipment. Led the enterprise-wide Windows 10 rollout security effort including DISA STIG compliance evaluation, executive authorization coordination, and continuous monitoring integration. Analyzed production CDM data to build automation and scoring methodologies, including automated Common Platform Enumeration (CPE) normalization routines and contributions to the Federal and Agency CDM Dashboard. Managed Agile/Scrum sprints for CDM Dashboard proof-of-concept efforts. Published ATF's first enterprise-wide Bluetooth protocol policy, establishing wireless security standards where none previously existed."
     },
     {
       "name": "Haystax Technology",
@@ -223,7 +255,7 @@
       "title": "CDM Dashboard Validation Event",
       "date": "2020-12",
       "awarder": "DHS CISA / Booz Allen Hamilton",
-      "summary": "Spearheaded CDM's largest IV&V test event, with 99% requirement satisfaction for Asset Management and Identity and Access Management capabilities integrated with the Elastic-based CDM Dashboard."
+      "summary": "Led CDM's largest IV&V test event, with 99% requirement satisfaction for Asset Management and Identity and Access Management capabilities integrated with the Elastic-based CDM Dashboard."
     },
     {
       "title": "IEEE Best Paper/Presentation Award",
@@ -326,7 +358,7 @@
       "name": "Gaming",
       "keywords": [
         "MagFest 2015 Warcraft III Champion",
-        "Two-time World Champion, Dark and Shattered Lands (competitive MUD)",
+        "Two-time World Champion, Dark and Shattered Lands (text-based MUD)",
         "ARPGs (Path of Exile, Diablo 2)",
         "Strategy Games (Civilization, Total War)",
         "CRPGs (Baldur's Gate, Dragon Age)"
@@ -380,9 +412,44 @@
       "summary": "Animal foster care through AWLA's foster care program."
     }
   ],
+  "projects": [
+    {
+      "name": "AI Agents and Failed Security Updates",
+      "entity": "George Mason University",
+      "type": "research",
+      "startDate": "2026-09",
+      "description": "Research on whether AI agents restore a service broken by a security update without reopening the patched vulnerability.",
+      "highlights": [
+        "Built a containerized research lab around real rsync, Caddy, and PostgreSQL security updates that break a running service, and measured whether AI agents restore service without reopening the patched vulnerability; ran 545 episodes across five frontier and open-weight models.",
+        "Scored every repair with independent checks of the service's actual state, not the agent's own report, and verified lab integrity by hashing files from outside the container.",
+        "Found that in 145 of 545 episodes the agent restored service by reintroducing the vulnerability, and in every one of them reported the service patched and working; paper under peer review at ACM TRUST 2027."
+      ],
+      "keywords": [
+        "AI safety",
+        "Patch management",
+        "Agent evaluation",
+        "Containers"
+      ]
+    },
+    {
+      "name": "Daily Patching Effort on AWS",
+      "type": "research",
+      "startDate": "2026-11",
+      "description": "Independent experiment measuring the daily work of keeping a server patched.",
+      "highlights": [
+        "Built a daily experiment on AWS that measures the work of keeping a Windows server near zero known vulnerabilities, with an AI patching agent and a scripted-updater baseline on twin machines."
+      ],
+      "keywords": [
+        "Patch management",
+        "Vulnerability management",
+        "AWS",
+        "AI agents"
+      ]
+    }
+  ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/aanvaribah/profile/main/resume.json",
     "version": "v1.0.0",
-    "lastModified": "2026-11-14"
+    "lastModified": "2026-11-30"
   }
 }
