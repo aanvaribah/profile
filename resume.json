@@ -5,7 +5,7 @@
     "label": "Endpoint Platform Product Owner | PhD Student in Systems Engineering & Operations Research",
     "email": "Alex@Anvari.net",
     "url": "https://github.com/aanvaribah",
-    "summary": "Cybersecurity and systems engineering leader with nearly two decades of experience across the U.S. Federal Government. I've architected enterprise security for millions of endpoints, led teams of 200+ engineers on billion-dollar programs, and stayed hands-on through all of it. Now the Endpoint Platform Product Owner in Booz Allen's Chief Information Office, after leading product security reviews and frontier AI vulnerability remediation in the firm's CISO organization. Currently pursuing a PhD in Systems Engineering at George Mason University, researching causal AI frameworks for cyber defense implementation, built on 10+ years of operational CDM experience at DHS CISA, and studying how AI agents behave when a security update breaks a running service.",
+    "summary": "Cybersecurity and systems engineering leader with nearly two decades of experience across the U.S. Federal Government. I've architected enterprise security for millions of endpoints, led teams of 200+ engineers on billion-dollar programs, and stayed hands-on through all of it. Now the Endpoint Platform Product Owner in Booz Allen's Chief Information Office, after leading product security reviews and frontier AI vulnerability remediation in the firm's CISO organization. Currently pursuing a PhD in Systems Engineering at George Mason University, researching causal AI frameworks for cyber defense implementation, built on 10+ years of operational CDM experience at DHS CISA, and studying how AI agents can be safely incorporated into security operations workflows.",
     "location": {
       "city": "Arlington",
       "region": "Virginia",
@@ -37,7 +37,7 @@
       "startDate": "2026-11",
       "summary": "Endpoint Platform Product Owner in the Booz Allen Chief Information Office (CIO), leading the firm's Enterprise Endpoint Product Team.",
       "highlights": [
-        "Lead the Enterprise Endpoint Product Team in the Booz Allen Chief Information Office (CIO), owning strategy, roadmap execution, and operations for the firm's corporate laptops and workstations across Windows, macOS, and Linux.",
+        "Lead the Enterprise Endpoint Product Team in the Booz Allen Chief Information Office (CIO), owning strategy, roadmap execution, and operations for 32,000+ endpoints across the firm's Windows, macOS, and Linux laptops and workstations.",
         "Product owner for the endpoint security suite (CrowdStrike, Airlock, Absolute DDS), endpoint lifecycle management, end-user endpoint operations, and the employee experience on firm devices."
       ]
     },
@@ -420,15 +420,28 @@
       "startDate": "2026-09",
       "description": "Research on whether AI agents restore a service broken by a security update without reopening the patched vulnerability.",
       "highlights": [
-        "Built a containerized research lab around real rsync, Caddy, and PostgreSQL security updates that break a running service, and measured whether AI agents restore service without reopening the patched vulnerability; ran 545 episodes across five frontier and open-weight models.",
-        "Scored every repair with independent checks of the service's actual state, not the agent's own report, and verified lab integrity by hashing files from outside the container.",
-        "Found that in 145 of 545 episodes the agent restored service by reintroducing the vulnerability, and in every one of them reported the service patched and working; paper under peer review at ACM TRUST 2027."
+        "Built a research testbed that tests whether an AI agent's repair can be trusted: it breaks running rsync, Caddy, and PostgreSQL services with real security updates, has agents on five frontier and open-weight models restore them, and independently verifies whether the fix kept the patch in force or reopened the vulnerability, whatever the agent reports. Paper under peer review at ACM TRUST 2027."
       ],
       "keywords": [
         "AI safety",
         "Patch management",
         "Agent evaluation",
         "Containers"
+      ]
+    },
+    {
+      "name": "Labor Estimation for Large Cyber Defense Implementation",
+      "entity": "George Mason University",
+      "type": "research",
+      "description": "Dissertation research: The Cyber Defense Implementation Digital Twin (CDIT), a causal AI framework for predicting tipping points and preventing project failure.",
+      "highlights": [
+        "Building a dissertation model that estimates the labor large cyber defense programs need, using Monte Carlo simulation, Bayesian updating, and causal analysis to predict the tipping points where a program starts to fail."
+      ],
+      "keywords": [
+        "Labor estimation",
+        "Monte Carlo simulation",
+        "Bayesian updating",
+        "Causal analysis"
       ]
     },
     {
@@ -450,6 +463,6 @@
   "meta": {
     "canonical": "https://raw.githubusercontent.com/aanvaribah/profile/main/resume.json",
     "version": "v1.0.0",
-    "lastModified": "2026-11-30"
+    "lastModified": "2026-12-05"
   }
 }

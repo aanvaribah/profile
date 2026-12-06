@@ -10,13 +10,13 @@
 
 I'm the Endpoint Platform Product Owner in Booz Allen Hamilton's Chief Information Office, where I lead the team that owns the firm's corporate laptops and workstations, including their security suite and lifecycle management. Before this I was an Enterprise Security Architect in the CISO organization, running product security reviews and using frontier AI models to find and fix code vulnerabilities in Project Glasswing and Project Daybreak. Earlier I spent over a decade on federal CDM, from solution architect up to running a 150+ person engineering organization across multiple agencies.
 
-I'm pursuing a PhD at George Mason in Systems Engineering & Operations Research. My dissertation applies causal AI to predicting when large cyber defense programs are about to fail. Separately, I study what AI agents do when a security update breaks a running service (see Research below).
+I'm pursuing a PhD at George Mason in Systems Engineering & Operations Research. My dissertation applies causal AI to predicting when large cyber defense programs are about to fail. Separately, I research how AI agents can be safely incorporated into security operations workflows (see Research below).
 
 ## Career Highlights
 
 ### Booz Allen Hamilton (2018 – Present)
 
-**Endpoint Platform Product Owner** - Lead the Enterprise Endpoint Product Team in Booz Allen's Chief Information Office, owning strategy, roadmap execution, and operations for the firm's corporate laptops and workstations across Windows, macOS, and Linux. Also own the endpoint security suite (CrowdStrike, Airlock, Absolute DDS), endpoint lifecycle management, and employee experience.
+**Endpoint Platform Product Owner** - Lead the Enterprise Endpoint Product Team in Booz Allen's Chief Information Office, owning strategy, roadmap execution, and operations for 32,000+ endpoints across the firm's Windows, macOS, and Linux laptops and workstations. Also own the endpoint security suite (CrowdStrike, Airlock, Absolute DDS), endpoint lifecycle management, and employee experience.
 
 **Enterprise Security Architect** - Supported the Booz Allen CISO on product security.
 
@@ -54,17 +54,14 @@ Worked in risk analysis, requirements engineering, information assurance, and fe
 | **M.S.** (2016) | George Mason University | Systems Engineering, C4I Concentration |
 | **B.S.** (2009) | George Mason University | Systems Engineering, Control Systems |
 
-**Dissertation research:** *The Cyber Defense Implementation Digital Twin (CDIT): A Causal AI Framework for Predicting Tipping Points and Preventing Project Failure*. Applying Monte Carlo simulation, Bayesian updating, and causal analysis to enterprise-wide cyber defense programs.
-
 ## Research
 
-**AI agents and failed security updates** (George Mason University)
+**George Mason University**
 
-- Built a containerized research lab around real rsync, Caddy, and PostgreSQL security updates that break a running service, and measured whether AI agents restore service without reopening the patched vulnerability; ran 545 episodes across five frontier and open-weight models.
-- Scored every repair with independent checks of the service's actual state, not the agent's own report, and verified lab integrity by hashing files from outside the container.
-- Found that in 145 of 545 episodes the agent restored service by reintroducing the vulnerability, and in every one of them reported the service patched and working; paper under peer review at ACM TRUST 2027.
+- Built a research testbed that tests whether an AI agent's repair can be trusted: it breaks running rsync, Caddy, and PostgreSQL services with real security updates, has agents on five frontier and open-weight models restore them, and independently verifies whether the fix kept the patch in force or reopened the vulnerability, whatever the agent reports. Paper under peer review at ACM TRUST 2027.
+- Building a dissertation model that estimates the labor large cyber defense programs need, using Monte Carlo simulation, Bayesian updating, and causal analysis to predict the tipping points where a program starts to fail.
 
-**Daily patching effort on AWS** (independent)
+**Independent**
 
 - Built a daily experiment on AWS that measures the work of keeping a Windows server near zero known vulnerabilities, with an AI patching agent and a scripted-updater baseline on twin machines.
 
