@@ -445,7 +445,7 @@
       ]
     },
     {
-      "name": "Daily Patching Effort on AWS",
+      "name": "Toward Zero Known Vulnerabilities: AI Agent vs. Scripted Patching",
       "type": "research",
       "startDate": "2026-11",
       "description": "Independent experiment measuring the daily work of keeping a server patched.",
